@@ -1,0 +1,14 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Private keys (never push them)
+*.pem
+
+# Virtual environment (if any)
+venv/
+.env
+
+# Encrypted files if you don’t want them in repo
+*.enc
+*.sig
